@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111414">
+  <meta name="description" content="Capture, recreate and compare personal recordings over time.">
+  <title>Alternate Self</title>
+  <link rel="icon" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Workspace navigation">
+      <button class="brand" data-go="compare" aria-label="Alternate Self home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+        <span>Alternate Self<small>PERSONAL ARCHIVE</small></span>
+      </button>
+      <div class="menu">
+        <div class="section-label">Workspace</div>
+        <nav aria-label="Main">
+          <button data-go="compare" data-icon="compare">Compare</button>
+          <button data-go="library" data-icon="library">Collections</button>
+          <button data-go="capture" data-icon="camera">Capture</button>
+        </nav>
+        <div class="collection-nav">
+          <div class="section-label">Your collections <button id="new-collection" class="icon-button" data-icon="plus" aria-label="New collection" title="New collection"></button></div>
+          <div id="side-collections"></div>
+        </div>
+      </div>
+      <div class="sidebar-bottom">
+        <button data-go="storage" data-icon="archive" title="Storage &amp; backup">Storage &amp; backup</button>
+        <div class="privacy-chip"><i></i> Stored on this device</div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div id="breadcrumb"></div>
+        <div class="top-actions">
+          <button class="button subtle" id="import-button" data-icon="upload">Import media</button>
+          <button class="button primary" id="capture-button" data-icon="camera">New recording</button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1" aria-busy="true"></main>
+    </div>
+  </div>
+  <dialog id="dialog"></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>Enable JavaScript to use this device’s media and storage tools.</noscript>
+</body>
+</html>
