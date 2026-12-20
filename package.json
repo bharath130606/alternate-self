@@ -1,0 +1,6 @@
+{
+  "name": "alternate-self",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/*.test.js", "test:browser": "node tests/browser.mjs" }
+}
